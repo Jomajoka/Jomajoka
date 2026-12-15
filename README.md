@@ -34,6 +34,7 @@
 - Python 3.12 · Ollama · CI with a guard that stops security tests being removed or skipped
 
 ### Other projects
+- **Squadron** *(in progress, private repo)*: group motorcycle ride app where riders see each other live on a map. React Native (Expo) Android app, Node/TypeScript backend with a WebSocket live hub, packaged with Docker for Azure Container Apps
 - **[Sanrakshak FRA Atlas](https://github.com/Jomajoka/Sanrakshak_FRA_ATLAS)**: Smart India Hackathon 2025 prototype
 - **[AI-EmailAssistant](https://github.com/Jomajoka/AI-EmailAssistant)**: sorts emails and pulls out tasks and deadlines with NLP, shown on one dashboard
 - **[GeckoChat](https://github.com/Jomajoka/GeckoChat)**: real-time chat with Next.js and Firebase
@@ -42,10 +43,16 @@
 
 ### 🧰 Tech I've shipped code in
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,go&perline=13" alt="Python, TypeScript, JavaScript, Java, Go">
-  <br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flask,firebase,jest,maven,git,linux&perline=13" alt="React, Next.js, Flask, Firebase, Jest, Maven, Git, Linux">
-</p>
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=java,py,ts,js,go&perline=13" alt="Java, Python, TypeScript, JavaScript, Go">
 
-**Areas:** web security hardening (auth/JWT, deserialization, DNS rebinding) · frontend refactoring · local LLM tooling
+**Backend & databases**<br>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,flask,postgres,mysql&perline=13" alt="Spring Boot, Node.js, Express, FastAPI, Flask, PostgreSQL, MySQL">
+
+**Frontend & mobile** <sub>(React, React Native / Expo)</sub><br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,firebase&perline=13" alt="React, React Native, Next.js, Firebase">
+
+**Cloud & tools**<br>
+<img src="https://skillicons.dev/icons?i=azure,docker,maven,jest,git,linux&perline=13" alt="Azure, Docker, Maven, Jest, Git, Linux">
+
+**Areas:** backend development (Java, Spring Boot, REST APIs, PostgreSQL/MySQL) · cloud and containers (Docker multi-stage builds, GitHub Container Registry, Azure Container Apps via the `az` CLI) · real-time apps (WebSockets) · web security hardening (auth/JWT, deserialization, DNS rebinding) · frontend and mobile (React, React Native/Expo, TypeScript) · local LLM tooling
