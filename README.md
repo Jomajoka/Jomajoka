@@ -1,7 +1,7 @@
 <h1 align="center">Joel Mathew Joseph</h1>
 
 <p align="center">
-  Final-year CSE student at DSU, Bangalore · I fix bugs in large open-source codebases and build security-minded tools
+  Final-year CSE student at DSU, Bangalore · I build backend systems and AI tools, and contribute to large production codebases and open source projects. I care about clean design, privacy, and software that holds up for the people relying on it.
 </p>
 
 <p align="center">
